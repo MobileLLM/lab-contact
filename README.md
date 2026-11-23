@@ -18,4 +18,4 @@ Scan the QR code below to join our WeChat group:
 
 Join our community on Discord:
 
-**[https://discord.gg/3bhPrAarW](https://discord.gg/3bhPrAarW)**
+**[https://discord.gg/gsKrPR3h2](https://discord.gg/gsKrPR3h2)**
